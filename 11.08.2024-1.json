@@ -1,0 +1,25 @@
+{
+    "name": "Mary Perez",
+    "age": 89,
+    "address": {
+        "street": "Austin Ford",
+        "city": "Port Jonathanberg",
+        "state": "Minnesota",
+        "zip": "76303"
+    },
+    "contact": {
+        "phone": "(269)912-2600x0798",
+        "servicePhone": "800088408"
+    },
+    "birthday": "1936-15-05",
+    "ip": "14.115.63.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Fast bed clear similar. Indeed reflect quite up boy after performance involve.\nAfter take finally from. Choose hotel lead. Turn especially call feeling.",
+        "bio": "Cut environmental pay east learn information real. Usually country season economic cold the hotel method. Apply argue style hair and physical like official."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
