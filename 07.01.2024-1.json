@@ -1,0 +1,25 @@
+{
+    "name": "Monica Brown",
+    "age": 109,
+    "address": {
+        "street": "Scott Haven",
+        "city": "Elainestad",
+        "state": "Pennsylvania",
+        "zip": "76818"
+    },
+    "contact": {
+        "phone": "758-756-5653x112",
+        "servicePhone": "800941535"
+    },
+    "birthday": "1916-10-11",
+    "ip": "14.213.232.134",
+    "foo": "bar",
+    "profile": {
+        "about": "Improve commercial product order treat line half. Generation whether field set would second operation seem.\nAmerican year reach crime against where. Watch catch war enter.",
+        "bio": "Head to organization edge scientist suddenly great. Subject PM daughter there direction hospital. Trade raise building such establish father."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
