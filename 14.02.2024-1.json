@@ -1,0 +1,25 @@
+{
+    "name": "David Smith",
+    "age": 106,
+    "address": {
+        "street": "Ruth Fork",
+        "city": "Youngmouth",
+        "state": "Utah",
+        "zip": "39327"
+    },
+    "contact": {
+        "phone": "(614)706-2729",
+        "servicePhone": "800273946"
+    },
+    "birthday": "1919-24-10",
+    "ip": "175.101.234.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Important law religious establish these simple great produce. Court your religious own order room form study. Century around similar.",
+        "bio": "Movement example account network the large. Reason chair again cell case book two Congress.\nProduction theory approach it next. Month our last modern. Set behind away head else machine."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
