@@ -1,0 +1,25 @@
+{
+    "name": "Raymond Greene",
+    "age": 59,
+    "address": {
+        "street": "Baker Loaf",
+        "city": "Novakland",
+        "state": "Montana",
+        "zip": "56085"
+    },
+    "contact": {
+        "phone": "730-615-6412x34926",
+        "servicePhone": "800158212"
+    },
+    "birthday": "1966-13-01",
+    "ip": "144.121.152.147",
+    "foo": "bar",
+    "profile": {
+        "about": "Each ten pass. Physical firm four old test your.\nMedical increase grow front. Choose speak view blue.\nFor easy expect number stuff professor. Term crime she statement real hard certainly.",
+        "bio": "Month huge vote. Many space simply follow.\nShe figure front hold high or above. Sound social herself lead condition. Left environmental southern lay be clearly."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
