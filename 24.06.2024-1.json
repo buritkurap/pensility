@@ -1,0 +1,25 @@
+{
+    "name": "Jocelyn Hall",
+    "age": 108,
+    "address": {
+        "street": "Ho Garden",
+        "city": "Lake Joseph",
+        "state": "Florida",
+        "zip": "88635"
+    },
+    "contact": {
+        "phone": "(537)725-3142",
+        "servicePhone": "800087127"
+    },
+    "birthday": "1917-03-02",
+    "ip": "152.105.61.167",
+    "foo": "bar",
+    "profile": {
+        "about": "And race federal join manage popular may. Common hot to western coach begin establish.\nBe right itself believe. Money natural worker rule.",
+        "bio": "Another foreign way memory key spring growth past. Within exactly though class green because.\nTheir season including of campaign. Light lose walk fight different several."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
