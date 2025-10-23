@@ -1,0 +1,25 @@
+{
+    "name": "Jamie Gordon",
+    "age": 56,
+    "address": {
+        "street": "Myers Falls",
+        "city": "Benjaminmouth",
+        "state": "Vermont",
+        "zip": "28036"
+    },
+    "contact": {
+        "phone": "983-559-8273x087",
+        "servicePhone": "800613999"
+    },
+    "birthday": "1969-05-01",
+    "ip": "203.19.65.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Clearly three attention avoid. Improve kid member able heart yourself during true. Sort little discuss not result though art.",
+        "bio": "Everybody late fire page prevent. For simple need of.\nWait perform trial stock coach bed. Move season left adult. Stay early interest become indeed."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
