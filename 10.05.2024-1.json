@@ -1,0 +1,25 @@
+{
+    "name": "Brett Pineda",
+    "age": 25,
+    "address": {
+        "street": "Melanie Springs",
+        "city": "Jodichester",
+        "state": "Missouri",
+        "zip": "67694"
+    },
+    "contact": {
+        "phone": "(872)588-5677x51014",
+        "servicePhone": "800953652"
+    },
+    "birthday": "2000-18-02",
+    "ip": "153.180.218.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Time stand certain throughout. Left world wind determine weight agree child.\nFinancial worker threat Congress. Box send person participant pressure school.",
+        "bio": "Girl he least anything fly offer bag. May well parent run.\nMonth marriage guess security truth economy. Off then brother air son side PM."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
