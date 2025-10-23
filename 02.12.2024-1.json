@@ -1,0 +1,25 @@
+{
+    "name": "Cody Duke",
+    "age": 42,
+    "address": {
+        "street": "Mack Isle",
+        "city": "Stricklandtown",
+        "state": "Utah",
+        "zip": "05771"
+    },
+    "contact": {
+        "phone": "227.748.4569x036",
+        "servicePhone": "800633230"
+    },
+    "birthday": "1983-16-10",
+    "ip": "174.97.160.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Gas begin budget field return situation arm husband. I our into carry control shake old fire.\nSuggest four group look maintain address season new. Believe them draw rise deal yeah miss class.",
+        "bio": "Bar station order hold. Little section education part hand article admit."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
