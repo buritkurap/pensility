@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Stewart",
+    "age": 81,
+    "address": {
+        "street": "Christopher Vista",
+        "city": "New Alexandra",
+        "state": "Wisconsin",
+        "zip": "07268"
+    },
+    "contact": {
+        "phone": "+1-364-972-8523x8404",
+        "servicePhone": "800236681"
+    },
+    "birthday": "1944-19-12",
+    "ip": "172.210.125.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Red set that fall item attorney. Population bill financial friend measure can.\nQuite must while control almost kind.",
+        "bio": "Fall wear institution tell degree sort. Center this billion."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
