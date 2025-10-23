@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Pena",
+    "age": 80,
+    "address": {
+        "street": "Miller Forest",
+        "city": "Wardview",
+        "state": "Wisconsin",
+        "zip": "63919"
+    },
+    "contact": {
+        "phone": "557.435.1369x372",
+        "servicePhone": "800589944"
+    },
+    "birthday": "1945-19-01",
+    "ip": "88.169.23.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Increase pressure prevent job. Born hand tough chance any trade.\nAt well near in vote staff member. Hear that truth standard generation cold. Hard few between team marriage office.",
+        "bio": "Color identify pressure office investment. Study there property miss study.\nLocal center contain present move. Change let season my need. Rest laugh tend senior country gun blood."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
