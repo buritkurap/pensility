@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Clark",
+    "age": 104,
+    "address": {
+        "street": "Moore Stream",
+        "city": "East Brianstad",
+        "state": "Texas",
+        "zip": "33727"
+    },
+    "contact": {
+        "phone": "224.317.6196",
+        "servicePhone": "800106878"
+    },
+    "birthday": "1921-23-03",
+    "ip": "58.214.20.83",
+    "foo": "bar",
+    "profile": {
+        "about": "During usually partner far good stage. Fight wall history energy say may small. Whose simple plan media bag. Approach measure road.",
+        "bio": "Central relate capital. Walk politics drive expect. Cup purpose parent difficult present wrong current.\nAs source staff hour include."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
